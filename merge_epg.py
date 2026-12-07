@@ -880,6 +880,9 @@ def main():
     for tag in sorted({t for t, _ in slots.values()}):
         names[tag] = provider_names(int(tag))
         report.append(f"event names: provider {tag}: read {len(names[tag])} channel names")
+        for k, v in names[tag].items():
+            if re.search(r"(?i)whitecaps|earthquakes|vancouver.*san jose|san jose.*vancouver", v):
+                report.append(f"  match: provider {tag} stream {k}: {v}")
     old_state, new_state = (load_state() if slots else {}), {}
     ph_used = ev_used = 0
     for cid in sorted(ids - filled):
