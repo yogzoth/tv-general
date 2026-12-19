@@ -1,0 +1,73 @@
+Built 2026-12-19 14:40 UTC
+Trex guide: download failed (HTTPError 513)
+old tv-general guide: download failed (HTTPError 403)
+epg_ripper_CA2.xml.gz: 124 channels, 14500 listings
+epg_ripper_US2.xml.gz: 241 channels, 22058 listings
+epg_ripper_US_LOCALS1.xml.gz: 25 channels, 2802 listings
+epg_ripper_US_SPORTS1.xml.gz: 0 channels, 0 listings
+epg_ripper_UK1.xml.gz: 105 channels, 10626 listings
+epg_ripper_IE1.xml.gz: 23 channels, 2516 listings
+epg_ripper_AU1.xml.gz: 34 channels, 5862 listings
+epg_ripper_PT1.xml.gz: 46 channels, 3516 listings
+epg_ripper_PLEX1.xml.gz: 37 channels, 3821 listings
+epg_US.xml.gz: 0 channels, 0 listings
+epg_CA.xml.gz: 0 channels, 0 listings
+epg_GB.xml.gz: 0 channels, 0 listings
+epg_AU.xml.gz: 0 channels, 0 listings
+epg_ripper_AE1.xml.gz: 8 channels, 850 listings
+epg_ripper_AL1.xml.gz: 2 channels, 89 listings
+epg_ripper_AT1.xml.gz: 1 channels, 168 listings
+epg_ripper_BA1.xml.gz: 2 channels, 252 listings
+epg_ripper_CH1.xml.gz: 3 channels, 454 listings
+epg_ripper_CL1.xml.gz: 1 channels, 53 listings
+epg_ripper_CO1.xml.gz: 1 channels, 67 listings
+epg_ripper_CR1.xml.gz: 1 channels, 66 listings
+epg_ripper_CY1.xml.gz: 1 channels, 82 listings
+epg_ripper_CZ1.xml.gz: 1 channels, 115 listings
+epg_ripper_DE1.xml.gz: 1 channels, 106 listings
+epg_ripper_DK1.xml.gz: 1 channels, 126 listings
+epg_ripper_DO1.xml.gz: 1 channels, 50 listings
+epg_ripper_ES1.xml.gz: 1 channels, 58 listings
+epg_ripper_FI1.xml.gz: 1 channels, 141 listings
+epg_ripper_GR1.xml.gz: 1 channels, 78 listings
+epg_ripper_HK1.xml.gz: 1 channels, 130 listings
+epg_ripper_HU1.xml.gz: 1 channels, 153 listings
+epg_ripper_ID1.xml.gz: 1 channels, 29 listings
+epg_ripper_IL1.xml.gz: 1 channels, 80 listings
+epg_ripper_IN1.xml.gz: 2 channels, 284 listings
+epg_ripper_JM1.xml.gz: 1 channels, 96 listings
+epg_ripper_KE1.xml.gz: 1 channels, 45 listings
+epg_ripper_KR1.xml.gz: 1 channels, 95 listings
+epg_ripper_LT1.xml.gz: 1 channels, 107 listings
+epg_ripper_LU1.xml.gz: 2 channels, 121 listings
+epg_ripper_MT1.xml.gz: 1 channels, 142 listings
+epg_ripper_MX1.xml.gz: 1 channels, 62 listings
+epg_ripper_MY1.xml.gz: 2 channels, 216 listings
+epg_ripper_NG1.xml.gz: 0 channels, 0 listings
+epg_ripper_NL1.xml.gz: 3 channels, 432 listings
+epg_ripper_NO1.xml.gz: 0 channels, 0 listings
+epg_ripper_NZ1.xml.gz: 12 channels, 817 listings
+epg_ripper_PA1.xml.gz: 1 channels, 22 listings
+epg_ripper_PE1.xml.gz: 1 channels, 75 listings
+epg_ripper_PL1.xml.gz: 1 channels, 164 listings
+epg_ripper_RO1.xml.gz: 1 channels, 53 listings
+epg_ripper_RS1.xml.gz: 1 channels, 115 listings
+epg_ripper_SA2.xml.gz: 1 channels, 127 listings
+epg_ripper_SE1.xml.gz: 1 channels, 126 listings
+epg_ripper_SG1.xml.gz: 1 channels, 187 listings
+epg_ripper_SV1.xml.gz: 1 channels, 55 listings
+epg_ripper_TH1.xml.gz: 0 channels, 0 listings
+epg_ripper_UA1.xml.gz: 2 channels, 96 listings
+epg_ripper_UY1.xml.gz: 1 channels, 72 listings
+epg_ripper_ZA1.xml.gz: 1 channels, 68 listings
+backup guides: 3913 listings filled holes on 211 of 682 patchy channels
+overlapping listings removed: 530
+west feeds: 55 of 56 made from their East guide, 3 hours later
+last guide: 14091 listings carried over to fill gaps (147 channels kept from last time)
+event names: provider 1: read 0 channel names
+event names: provider 2: read 0 channel names
+placeholders: 182 channels, 0 of them showing a live event
+movie years borrowed from elsewhere in the guide: 487; films with no known year marked (???): 604
+Channels with listings: 1119 of 1133
+No listings: AmarinTV.HD.th, Channels.ng, DWEnglish.us, Fanduel.us, Fox.Sports.4K.us2, Juice.TV.nz, MAVTV.us, NRK1.Norway.(NO,NO).no, SaltLightTV.ca, Shine.nz, TVNZ.1.nz, TVNZ.2.nz, US-New England Sports Network, plex.tv.LiveNOW.from.FOX.plex
+Catch-up streams (0): 
