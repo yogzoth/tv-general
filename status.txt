@@ -1,0 +1,73 @@
+Built 2026-12-26 19:44 UTC
+Trex guide: download failed (HTTPError 513)
+old tv-general guide: download failed (HTTPError 403)
+epg_ripper_CA2.xml.gz: 124 channels, 14772 listings
+epg_ripper_US2.xml.gz: 241 channels, 20766 listings
+epg_ripper_US_LOCALS1.xml.gz: 25 channels, 2607 listings
+epg_ripper_US_SPORTS1.xml.gz: 0 channels, 0 listings
+epg_ripper_UK1.xml.gz: 105 channels, 9716 listings
+epg_ripper_IE1.xml.gz: 23 channels, 2406 listings
+epg_ripper_AU1.xml.gz: 34 channels, 5695 listings
+epg_ripper_PT1.xml.gz: 46 channels, 3179 listings
+epg_ripper_PLEX1.xml.gz: 37 channels, 3860 listings
+epg_US.xml.gz: 0 channels, 0 listings
+epg_CA.xml.gz: 0 channels, 0 listings
+epg_GB.xml.gz: 0 channels, 0 listings
+epg_AU.xml.gz: 0 channels, 0 listings
+epg_ripper_AE1.xml.gz: 8 channels, 853 listings
+epg_ripper_AL1.xml.gz: 2 channels, 101 listings
+epg_ripper_AT1.xml.gz: 1 channels, 118 listings
+epg_ripper_BA1.xml.gz: 2 channels, 301 listings
+epg_ripper_CH1.xml.gz: 3 channels, 394 listings
+epg_ripper_CL1.xml.gz: 1 channels, 31 listings
+epg_ripper_CO1.xml.gz: 1 channels, 60 listings
+epg_ripper_CR1.xml.gz: 1 channels, 31 listings
+epg_ripper_CY1.xml.gz: 1 channels, 81 listings
+epg_ripper_CZ1.xml.gz: 1 channels, 56 listings
+epg_ripper_DE1.xml.gz: 1 channels, 108 listings
+epg_ripper_DK1.xml.gz: 1 channels, 101 listings
+epg_ripper_DO1.xml.gz: 1 channels, 18 listings
+epg_ripper_ES1.xml.gz: 1 channels, 55 listings
+epg_ripper_FI1.xml.gz: 1 channels, 118 listings
+epg_ripper_GR1.xml.gz: 1 channels, 74 listings
+epg_ripper_HK1.xml.gz: 1 channels, 130 listings
+epg_ripper_HU1.xml.gz: 1 channels, 175 listings
+epg_ripper_ID1.xml.gz: 0 channels, 0 listings
+epg_ripper_IL1.xml.gz: 1 channels, 78 listings
+epg_ripper_IN1.xml.gz: 2 channels, 286 listings
+epg_ripper_JM1.xml.gz: 1 channels, 89 listings
+epg_ripper_KE1.xml.gz: 1 channels, 54 listings
+epg_ripper_KR1.xml.gz: 1 channels, 95 listings
+epg_ripper_LT1.xml.gz: 1 channels, 112 listings
+epg_ripper_LU1.xml.gz: 2 channels, 105 listings
+epg_ripper_MT1.xml.gz: 1 channels, 128 listings
+epg_ripper_MX1.xml.gz: 1 channels, 58 listings
+epg_ripper_MY1.xml.gz: 2 channels, 233 listings
+epg_ripper_NG1.xml.gz: 0 channels, 0 listings
+epg_ripper_NL1.xml.gz: 3 channels, 412 listings
+epg_ripper_NO1.xml.gz: 0 channels, 0 listings
+epg_ripper_NZ1.xml.gz: 12 channels, 896 listings
+epg_ripper_PA1.xml.gz: 1 channels, 20 listings
+epg_ripper_PE1.xml.gz: 1 channels, 70 listings
+epg_ripper_PL1.xml.gz: 1 channels, 190 listings
+epg_ripper_RO1.xml.gz: 1 channels, 45 listings
+epg_ripper_RS1.xml.gz: 1 channels, 110 listings
+epg_ripper_SA2.xml.gz: 1 channels, 124 listings
+epg_ripper_SE1.xml.gz: 1 channels, 106 listings
+epg_ripper_SG1.xml.gz: 1 channels, 176 listings
+epg_ripper_SV1.xml.gz: 1 channels, 24 listings
+epg_ripper_TH1.xml.gz: 0 channels, 0 listings
+epg_ripper_UA1.xml.gz: 2 channels, 91 listings
+epg_ripper_UY1.xml.gz: 1 channels, 35 listings
+epg_ripper_ZA1.xml.gz: 1 channels, 87 listings
+backup guides: 3774 listings filled holes on 205 of 682 patchy channels
+overlapping listings removed: 543
+west feeds: 55 of 56 made from their East guide, 3 hours later
+last guide: 1642 listings carried over to fill gaps (3 channels kept from last time)
+event names: provider 1: read 0 channel names
+event names: provider 2: read 0 channel names
+placeholders: 182 channels, 0 of them showing a live event
+movie years borrowed from elsewhere in the guide: 611; films with no known year marked (???): 649
+Channels with listings: 974 of 1133
+No listings: ABCKABC.us, ABCWABC.us, ABCWLS.us, ABCWSVNDT2.us, AMCThrillers.us, APTN.ca, ATNCricketPlus.ca, AmarinTV.HD.th, BET.us, BETHer.us, BETSOUL.us, BounceTV.us, CBCCalgary-CBRT.ca, CBCEdmonton-CBXT.ca, CBCHalifax-CBHT.ca, CBCMontreal-CBMT.ca, CBCOttawa-CBOT.ca, CBCToronto-CBLT.ca, CBCVancouver-CBUT.ca, CBCWinnipeg-CBWT.ca, CBSKCBS.us, CBSWBBM.us, CBSWFOR.us, CHCH.ca, CMT.ca, CNBCWorld.us, CP24.ca, CPAC.ca, CTV2Barrie-CKVR.ca, CTV2Ottawa-CHRO.ca, CTV2VancouverVictoria-CIVI.ca, CTVCalgary-CFCN.ca, CTVEdmonton-CFRN.ca, CTVHalifax-CJCH.ca, CTVMontreal-CFCF.ca, CTVOttawa-CJOH.ca, CTVToronto-CFTO.ca, CWWPIX.us, Celtic.spfl, Channels.ng, Charge!.us, Cheddar.us, CineLife.us, CityTv.ca, CityTvCalgary-CKAL.ca, CityTvMontreal-CJNT.ca, CityTvVancouver-CKVU.ca, CleoTV.us, ComedyDynamics.us, ComedyTV.us, Comet.us, Crime+Investigation.uk, Crunchyroll.us, DWEnglish.us, Dabl.us, DiscoveryTurbo.uk, DogTV.us, EEntertainmentTelevision.ca, EEntertainmentTelevision.us, EWTN.us, FETV.us, FOXKTTV.us, FOXSOUL.us, FOXWFLD.us, FOXWSVN.us, FXMovies.us, FYIChannel.us, FanDuelTV.us, Fanduel.us, FilmRiseAction.us, FilmRiseFreeMovies.us, FilmRiseHorror.us, FilmRiseTrueCrime.us, FilmRiseWestern.us, Food52.us, Fox.Sports.4K.us2, FoxSoccerPlus.us, FreeSpeechTV.us, GlobalBC-CHAN.ca, GlobalCalgary-CICT.ca, GlobalEdmonton-CITV.ca, GlobalMontreal-CKMI.ca, GlobalNewsBC1.ca, GlobalToronto-CIII.ca, Gusto.us, HBO2.ca, HGTV.ca, HGTV.us, HorseAndCountry.uk, INSP.us, IONPlus.us, InvestigationDiscovery.uk, Juice.TV.nz, LFCTV.uk, LOCALNOW.us, MAVTV.us, MAVTVSelect.us, MSGSNZone1.us, MagellanTVWildest.us, MilitaryHistoryChannel.us, MoviePlex.us, MuchMusic.ca, MyTimeMovieNetwork.us, NBCKNBC.us, NBCNewsNow.us, NBCWMAQ.us, NBCWNBC.us, NBCWTVJ.us, NECN.us, NESN.us, NESNplus.us, NRK1.Norway.(NO,NO).no, NationalGeographicWild.ca, NationalGeographicWild.us, Omni1-CFMT.ca, Omni2-CJMT.ca, OneAmericaNewsNetwork.us, OutdoorChannel.us, PBSWTTW.us, PXSports.us, PixL.us, PursuitChannel.us, RCTI.HD.id, RTP3.pt, Rai1.it, ReelzChannel.us, RetroPlex.us, SALTLIGHT.ca, SaltLightTV.ca, Shine.nz, SpectrumSportsNetLALakers.us, SportsGrid.us, TCM.ca, TCM.us, TF1.fr, TLC.ca, TMZ.us, TRT1.tr, TVNZ.1.nz, TVNZ.2.nz, TVOntario-CICA.ca, TYT.us, Telefe.ar, TheCowboyChannel.us, TheFilmDetective.us, ThePetCollective.us, UP.us, US-New England Sports Network, USANetwork.us, USATODAYNews.us, VRT1.be, WILDTV.ca, WeatherNationTV.us, WorldFishingNetwork.us, YesTV.ca, fuboSportsNetwork.us, plex.tv.LiveNOW.from.FOX.plex, west.EEntertainmentTelevision.us, БНТ1.bg
+Catch-up streams (0): 
