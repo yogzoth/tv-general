@@ -338,7 +338,7 @@ def up_next(title, start):
     et = datetime.fromtimestamp(start, ZoneInfo("America/New_York"))
     clock = lambda d: d.strftime("%I:%M %p").lstrip("0")
     day = "" if start - time.time() < 20 * 3600 else pt.strftime("%a ")
-    return (f"Next: {title} ({day}{clock(pt)} BC)",
+    return (f"Next: {title} ({day}{clock(pt)})",
             f"Starts {pt.strftime('%A, %B')} {pt.day} at {clock(pt)} BC time, {clock(et)} Eastern.")
 
 
