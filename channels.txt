@@ -1450,3 +1450,5 @@ CBCT.ca2
 CBC.St..John’s.ca2
 ph.DOCUMENTARY
 ph.TYT
+CHARGE!.us2
+i24.News.English.us2
