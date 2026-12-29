@@ -181,3 +181,61 @@ ph.G.MLS.01	MLS · No match yet	MLS matches show up here a few hours before kick
 ph.G.MLS.02	MLS · No match yet	MLS matches show up here a few hours before kickoff.
 ph.G.MLS.03	MLS · No match yet	MLS matches show up here a few hours before kickoff.
 ph.G.MLS.04	MLS · No match yet	MLS matches show up here a few hours before kickoff.
+ph.VANCOUVER.CANUCKS	Vancouver Canucks	Canucks games when they are on.
+ph.OLN	OLN	Outdoor, adventure and reality shows.
+ph.W.AFGHANISTAN	TOLO	National television from Afghanistan.
+ph.W.ANGOLA	TPA 1	National television from Angola.
+ph.W.ARMENIA	ARMENIA TV	National television from Armenia.
+ph.W.AZERBAIJAN	AZTV	National television from Azerbaijan.
+ph.W.BANGLADESH	ATN BANGLA	National television from Bangladesh.
+ph.W.BELARUS	BELARUS 1	National television from Belarus.
+ph.W.BENIN	BENIN TV	National television from Benin.
+ph.W.BRAZIL	GLOBO	National television from Brazil.
+ph.W.CAPE.VERDE	TCV	National television from Cape Verde.
+ph.W.ERITREA	ERI TV	National television from Eritrea.
+ph.W.ESTONIA	ETV	National television from Estonia.
+ph.W.ETHIOPIA	EBS	National television from Ethiopia.
+ph.W.GABON	GABON 1ÈRE	National television from Gabon.
+ph.W.GEORGIA	RUSTAVI 2	National television from Georgia.
+ph.W.GUINEA	RTG	National television from Guinea.
+ph.W.HAITI	TÉLÉ GINEN	National television from Haiti.
+ph.W.HONG.KONG	TVB	National television from Hong Kong.
+ph.W.IRAN	GEM TV	National television from Iran.
+ph.W.IVORY.COAST	RTI 1	National television from Ivory Coast.
+ph.W.JAPAN	NHK	National television from Japan.
+ph.W.KAZAKHSTAN	KTK	National television from Kazakhstan.
+ph.W.LIBYA	AL WATANIYA	National television from Libya.
+ph.W.MALI	ORTM	National television from Mali.
+ph.W.MAURITIUS	MBC 1	National television from Mauritius.
+ph.W.MONTENEGRO	RTCG 1	National television from Montenegro.
+ph.W.NEPAL	NEPAL TV	National television from Nepal.
+ph.W.NIGER	TÉLÉ SAHEL	National television from Niger.
+ph.W.NIGERIA	TVC NEWS	National television from Nigeria.
+ph.W.NORTH.MACEDONIA	SITEL	National television from North Macedonia.
+ph.W.PAKISTAN	HUM TV	National television from Pakistan.
+ph.W.PALESTINE	PALESTINE TV	National television from Palestine.
+ph.W.PERU	AMÉRICA	National television from Peru.
+ph.W.PHILIPPINES	GMA PINOY TV	National television from Philippines.
+ph.W.RWANDA	RTV	National television from Rwanda.
+ph.W.SENEGAL	RTS 1	National television from Senegal.
+ph.W.SLOVAKIA	MARKÍZA	National television from Slovakia.
+ph.W.SLOVENIA	POP TV	National television from Slovenia.
+ph.W.SOMALIA	SNTV	National television from Somalia.
+ph.W.SRI.LANKA	HIRU TV	National television from Sri Lanka.
+ph.W.SUDAN	SUDAN TV	National television from Sudan.
+ph.W.SYRIA	SYRIA TV	National television from Syria.
+ph.W.TAIWAN	TTV	National television from Taiwan.
+ph.W.TRINIDAD.TOBAGO	CNC3	National television from Trinidad & Tobago.
+ph.W.TUNISIA	EL HIWAR	National television from Tunisia.
+ph.W.UGANDA	NTV	National television from Uganda.
+ph.W.VENEZUELA	VENEVISIÓN	National television from Venezuela.
+ph.W.YEMEN	YEMEN TV	National television from Yemen.
+ph.CTV.RED.DEER	CTV Red Deer	Local CTV station for Red Deer, Alberta.
+ph.GLOBAL.NEWS.CALGARY	Global News Calgary	Live local news from Calgary.
+ph.GLOBAL.NEWS.WINNIPEG	Global News Winnipeg	Live local news from Winnipeg.
+ph.GLOBAL.NEWS.TORONTO	Global News Toronto	Live local news from Toronto.
+ph.CITYNEWS.24/7.WEST	CityNews 24/7 West	Live news around the clock.
+ph.W.CAMEROON	CANAL 2	National television from Cameroon.
+ph.W.FINLAND	NELONEN	National television from Finland.
+ph.W.GHANA	GBC	National television from Ghana.
+ph.W.SOUTH.AFRICA	E.TV	National television from South Africa.

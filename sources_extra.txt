@@ -45,3 +45,4 @@ https://epgshare01.online/epgshare01/epg_ripper_TH1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_UA1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz
