@@ -368,3 +368,6 @@ ph.CHILL.MOROCCO	Morocco · Ambient	Desert, coast and old cities.
 ph.CHILL.TURKEY	Turkey · Ambient	The Bosphorus, coasts and mountains.
 ph.CHILL.AUSTRALIA	Australia · Ambient	Beaches, cliffs and wild country.
 ph.CHILL.VIETNAM	Vietnam · Ambient	Green hills, rivers and mist.
+ph.RETRO.TV	Retro TV	Classic TV shows and old movies, all day.
+ph.PRESS.TV	Press TV	News and documentaries from Iran, in English.
+ph.RED.BULL.TV	Red Bull TV	Action sports, music and adventure films.

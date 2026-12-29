@@ -18,6 +18,7 @@ Provider links contain logins, so they are never written in this repo. They come
 from the PROVIDER_EPG_URL (Trex) and PROVIDER2_EPG_URL (old tv-general) secrets.
 """
 import html
+import json
 import gzip
 import io
 import os
@@ -183,12 +184,26 @@ def provider_names(n=1):
         if "xmltv.php" not in g:
             return {}
         url = g.replace("xmltv.php", "get.php") + "&type=m3u_plus&output=ts"
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (epg-merge)"})
-    try:
+    def read(u):
+        req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (epg-merge)"})
         with urllib.request.urlopen(req, timeout=300) as r:
-            text = r.read().decode("utf-8", "replace")
-    except Exception:
-        return {}
+            return r.read().decode("utf-8", "replace")
+    text = ""
+    for k in range(4):                     # one bad read must not blank every slot: the short list first, then the full one
+        if k:
+            time.sleep(20)
+        try:
+            if "get.php" in url and k % 2 == 0:
+                api = re.sub(r"&type=[^&]*|&output=[^&]*", "", url.replace("get.php", "player_api.php")) + "&action=get_live_streams"
+                out = {str(s.get("stream_id")): str(s.get("name") or "").strip() for s in json.loads(read(api))}
+                if len(out) > 100:
+                    return out
+            else:
+                text = read(url)
+                if "#EXTINF" in text:
+                    break
+        except Exception:
+            continue
     names, last = {}, None
     for line in text.splitlines():
         if line.startswith("#EXTINF"):
@@ -919,6 +934,8 @@ def main():
         if cid in ph:
             tag, num = slots.get(cid, ("1", None))
             raw = names.get(tag, {}).get(num)
+            if not raw and num and not names.get(tag):       # list not read this time: use the last names we saw
+                raw = old_state.get("raw:" + cid, [None])[0]
             raw_first = None
             if raw:
                 was = old_state.get("raw:" + cid)
