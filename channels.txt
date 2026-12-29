@@ -1439,3 +1439,14 @@ FX.HD.ca2
 Adult.Swim.ca2
 Red.Bull.TV.in
 CTV.Speed.HD.ca2
+CFJC.ca2
+CBC.Television-Windsor.9.ca2
+CKWS.ca2
+CHEX.ca2
+MCTV/CTV.Sudbury.Ch.5.ca2
+CKCW.ca2
+CBAT.ca2
+CBCT.ca2
+CBC.St..John’s.ca2
+ph.DOCUMENTARY
+ph.TYT

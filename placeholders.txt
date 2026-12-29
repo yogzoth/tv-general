@@ -354,3 +354,5 @@ ph.MLS.14	MLS 14	Live soccer. Games show up here when the season is on.
 ph.MLS.15	MLS 15	Live soccer. Games show up here when the season is on.
 plex.tv.LiveNOW.from.FOX.plex	LiveNOW from FOX	Live news as it happens, all day.
 ph.CITYNEWS.TORONTO	CityNews Toronto	Live news, weather and traffic for Toronto.
+ph.DOCUMENTARY	Documentary Channel	Documentary films and series, all day.
+ph.TYT	TYT	News and politics talk from The Young Turks.
