@@ -321,3 +321,35 @@ ph.PEACOCK.08	Peacock 08 · Event slot	Shows a live event when one is scheduled.
 ph.PEACOCK.09	Peacock 09 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
 ph.PEACOCK.10	Peacock 10 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
 ph.W.ROMANIA	PRO TV	National television from Romania.
+ph.X.CANADA.LOCAL.JOYTV	Joytv	Faith and family shows from Metro Vancouver.
+ph.MLB.01	MLB 01	Live baseball. Games show up here when the season is on.
+ph.MLB.02	MLB 02	Live baseball. Games show up here when the season is on.
+ph.MLB.03	MLB 03	Live baseball. Games show up here when the season is on.
+ph.MLB.04	MLB 04	Live baseball. Games show up here when the season is on.
+ph.MLB.05	MLB 05	Live baseball. Games show up here when the season is on.
+ph.MLB.06	MLB 06	Live baseball. Games show up here when the season is on.
+ph.MLB.07	MLB 07	Live baseball. Games show up here when the season is on.
+ph.MLB.08	MLB 08	Live baseball. Games show up here when the season is on.
+ph.MLB.09	MLB 09	Live baseball. Games show up here when the season is on.
+ph.MLB.10	MLB 10	Live baseball. Games show up here when the season is on.
+ph.MLB.11	MLB 11	Live baseball. Games show up here when the season is on.
+ph.MLB.12	MLB 12	Live baseball. Games show up here when the season is on.
+ph.MLB.13	MLB 13	Live baseball. Games show up here when the season is on.
+ph.MLB.14	MLB 14	Live baseball. Games show up here when the season is on.
+ph.MLB.15	MLB 15	Live baseball. Games show up here when the season is on.
+ph.MLS.01	MLS 01	Live soccer. Games show up here when the season is on.
+ph.MLS.02	MLS 02	Live soccer. Games show up here when the season is on.
+ph.MLS.03	MLS 03	Live soccer. Games show up here when the season is on.
+ph.MLS.04	MLS 04	Live soccer. Games show up here when the season is on.
+ph.MLS.05	MLS 05	Live soccer. Games show up here when the season is on.
+ph.MLS.06	MLS 06	Live soccer. Games show up here when the season is on.
+ph.MLS.07	MLS 07	Live soccer. Games show up here when the season is on.
+ph.MLS.08	MLS 08	Live soccer. Games show up here when the season is on.
+ph.MLS.09	MLS 09	Live soccer. Games show up here when the season is on.
+ph.MLS.10	MLS 10	Live soccer. Games show up here when the season is on.
+ph.MLS.11	MLS 11	Live soccer. Games show up here when the season is on.
+ph.MLS.12	MLS 12	Live soccer. Games show up here when the season is on.
+ph.MLS.13	MLS 13	Live soccer. Games show up here when the season is on.
+ph.MLS.14	MLS 14	Live soccer. Games show up here when the season is on.
+ph.MLS.15	MLS 15	Live soccer. Games show up here when the season is on.
+plex.tv.LiveNOW.from.FOX.plex	LiveNOW from FOX	Live news as it happens, all day.
