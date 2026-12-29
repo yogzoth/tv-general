@@ -1426,3 +1426,16 @@ ph.MLS.15
 Local.Now.us2
 America.HD.pe
 TH.-.TRATH.th
+CTV.Regina.HD.ca2
+Global.Regina.ca2
+CTV.Saskatoon.ca2
+Global.Saskatoon.ca2
+CKCO.ca2
+CTV.Two.-.London/Windsor.ca2
+NTV.HD.ca2
+ph.CITYNEWS.TORONTO
+USA.Network.HD.ca2
+FX.HD.ca2
+Adult.Swim.ca2
+Red.Bull.TV.in
+CTV.Speed.HD.ca2
