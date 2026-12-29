@@ -3,51 +3,51 @@ ph.CITYNEWS.24.7	CityNews Edmonton	Live news, weather and traffic for Edmonton.
 ph.UFC	UFC	UFC fights, replays and shows.
 ph.WWE	WWE	WWE shows, replays and live events.
 ph.TRILLERTV	TrillerTV	Combat sports, replays and live events.
-ph.SKY.SPORTS.BOX.OFFICE	Sky Sports Box Office	Pay-per-view events when scheduled.
-ph.UFC.01	UFC 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.UFC.02	UFC 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.BOXING.01	Boxing 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.BOXING.02	Boxing 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.BOXING.03	Boxing 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.BOXING.04	Boxing 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.PPV.01	PPV 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.PPV.02	PPV 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.PPV.03	PPV 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.PPV.04	PPV 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.DAZN.01	DAZN 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.DAZN.02	DAZN 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.DAZN.03	DAZN 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.DAZN.04	DAZN 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TRILLERTV.01	TrillerTV 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TRILLERTV.02	TrillerTV 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TRILLERTV.03	TrillerTV 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TRILLERTV.04	TrillerTV 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.LIVE.EVENT.01	Live Event 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.LIVE.EVENT.02	Live Event 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.LIVE.EVENT.03	Live Event 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.LIVE.EVENT.04	Live Event 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.LIVE.EVENT.05	Live Event 05 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.LIVE.EVENT.06	Live Event 06 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.LIVE.EVENT.07	Live Event 07 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.LIVE.EVENT.08	Live Event 08 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.LIVE.EVENT.09	Live Event 09 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.LIVE.EVENT.10	Live Event 10 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NETFLIX.01	Netflix 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NETFLIX.02	Netflix 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET.01	Sportsnet+ 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET.02	Sportsnet+ 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET.03	Sportsnet+ 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET.04	Sportsnet+ 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TSN.01	TSN+ 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TSN.02	TSN+ 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TSN.03	TSN+ 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TSN.04	TSN+ 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.01	NFL 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.02	NFL 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.03	NFL 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.04	NFL 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.05	NFL 05 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.06	NFL 06 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SKY.SPORTS.BOX.OFFICE	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.UFC.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.UFC.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.BOXING.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.BOXING.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.BOXING.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.BOXING.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.PPV.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.PPV.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.PPV.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.PPV.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.DAZN.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.DAZN.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.DAZN.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.DAZN.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TRILLERTV.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TRILLERTV.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TRILLERTV.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TRILLERTV.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.LIVE.EVENT.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.LIVE.EVENT.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.LIVE.EVENT.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.LIVE.EVENT.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.LIVE.EVENT.05	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.LIVE.EVENT.06	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.LIVE.EVENT.07	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.LIVE.EVENT.08	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.LIVE.EVENT.09	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.LIVE.EVENT.10	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.NETFLIX.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.NETFLIX.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TSN.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TSN.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TSN.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TSN.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.NFL.01	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.02	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.03	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.04	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.05	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.06	No game scheduled	The next game shows up here as soon as it is on the schedule.
 ph.CHILL.NATURESCAPE	Naturescape · Ambient	Nature scenes and natural sound, around the clock.
 ph.CHILL.TOURIST	Tourist · Ambient	Walking tours through cities and towns, in 4K.
 ph.CHILL.SLOW.TV	Slow TV · Ambient	Slow, unhurried journeys in 4K.
@@ -60,95 +60,95 @@ ph.CHILL.STARDUST	Stardust · Ambient	Stars, nebulae and deep space.
 ph.CHILL.MYZEN	MyZen · Ambient	Calm visuals and soft music.
 ph.CHILL.NORWAY	Norway · Ambient	Fjords, peaks and northern light.
 ph.CHILL.ICELAND	Iceland · Ambient	Volcanic coasts, glaciers and waterfalls.
-ph.T.NHL.01	NHL · No game yet	Tonight's NHL games show up here a few hours before puck drop.
-ph.T.NHL.02	NHL · No game yet	Tonight's NHL games show up here a few hours before puck drop.
-ph.T.NHL.03	NHL · No game yet	Tonight's NHL games show up here a few hours before puck drop.
-ph.T.NHL.04	NHL · No game yet	Tonight's NHL games show up here a few hours before puck drop.
-ph.T.NHL.05	NHL · No game yet	Tonight's NHL games show up here a few hours before puck drop.
-ph.T.NHL.06	NHL · No game yet	Tonight's NHL games show up here a few hours before puck drop.
-ph.T.NHL.07	NHL · No game yet	Tonight's NHL games show up here a few hours before puck drop.
-ph.T.NHL.08	NHL · No game yet	Tonight's NHL games show up here a few hours before puck drop.
-ph.T.NHL.09	NHL · No game yet	Tonight's NHL games show up here a few hours before puck drop.
-ph.T.NBA.01	NBA · No game yet	Tonight's NBA games show up here a few hours before tip-off.
-ph.T.NBA.02	NBA · No game yet	Tonight's NBA games show up here a few hours before tip-off.
-ph.T.NBA.03	NBA · No game yet	Tonight's NBA games show up here a few hours before tip-off.
-ph.T.NBA.04	NBA · No game yet	Tonight's NBA games show up here a few hours before tip-off.
-ph.T.NBA.05	NBA · No game yet	Tonight's NBA games show up here a few hours before tip-off.
-ph.T.NBA.06	NBA · No game yet	Tonight's NBA games show up here a few hours before tip-off.
-ph.T.NBA.07	NBA · No game yet	Tonight's NBA games show up here a few hours before tip-off.
-ph.T.NBA.08	NBA · No game yet	Tonight's NBA games show up here a few hours before tip-off.
-ph.T.MLB.01	MLB · No game yet	Today's MLB games show up here a few hours before first pitch.
-ph.T.MLB.02	MLB · No game yet	Today's MLB games show up here a few hours before first pitch.
-ph.T.MLB.BIG.INNING	MLB Big Inning	Live look-ins from around MLB on game days.
-ph.T.MLS.01	MLS · No match yet	MLS matches show up here a few hours before kickoff.
-ph.T.MLS.02	MLS · No match yet	MLS matches show up here a few hours before kickoff.
-ph.T.MLS.03	MLS · No match yet	MLS matches show up here a few hours before kickoff.
-ph.T.MLS.04	MLS · No match yet	MLS matches show up here a few hours before kickoff.
-ph.T.TENNIS.01	Tennis · No match yet	Live tennis matches show up here on match days.
-ph.T.TENNIS.02	Tennis · No match yet	Live tennis matches show up here on match days.
-ph.T.TENNIS.03	Tennis · No match yet	Live tennis matches show up here on match days.
-ph.T.TENNIS.04	Tennis · No match yet	Live tennis matches show up here on match days.
-ph.T.ESPNPLUS.01	ESPN+ · No event yet	ESPN+ games and events show up here on the day.
-ph.T.ESPNPLUS.02	ESPN+ · No event yet	ESPN+ games and events show up here on the day.
-ph.T.ESPNPLUS.03	ESPN+ · No event yet	ESPN+ games and events show up here on the day.
-ph.T.ESPNPLUS.04	ESPN+ · No event yet	ESPN+ games and events show up here on the day.
-ph.T.PEACOCK.01	Peacock · No event yet	Peacock games and events show up here on the day.
-ph.T.PEACOCK.02	Peacock · No event yet	Peacock games and events show up here on the day.
-ph.T.PEACOCK.03	Peacock · No event yet	Peacock games and events show up here on the day.
-ph.T.PEACOCK.04	Peacock · No event yet	Peacock games and events show up here on the day.
-ph.T.F1.TV	F1 TV	Formula 1 sessions and shows on race weekends.
-ph.T.F1.PIT	F1 Pit Lane	The pit lane feed during Formula 1 sessions.
-ph.T.F1.TRACKER	F1 Driver Tracker	Live track map during Formula 1 sessions.
-ph.T.F1.DATA	F1 Data	Live timing and data during Formula 1 sessions.
-ph.T.MOTOGP.01	MotoGP · No session yet	MotoGP sessions show up here on race weekends.
-ph.T.MOTOGP.02	MotoGP · No session yet	MotoGP sessions show up here on race weekends.
-ph.T.PARAMOUNT.01	Paramount+ · No event yet	Live events like UFC and PBR show up here on event day.
-ph.T.PARAMOUNT.02	Paramount+ · No event yet	Live events like UFC and PBR show up here on event day.
-ph.T.PARAMOUNT.03	Paramount+ · No event yet	Live events like UFC and PBR show up here on event day.
-ph.T.PARAMOUNT.04	Paramount+ · No event yet	Live events like UFC and PBR show up here on event day.
-ph.T.PPV.05	UK PPV · No event yet	UK pay-per-view events show up here on event day.
-ph.T.PPV.06	UK PPV · No event yet	UK pay-per-view events show up here on event day.
+ph.T.NHL.01	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NHL.02	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NHL.03	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NHL.04	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NHL.05	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NHL.06	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NHL.07	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NHL.08	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NHL.09	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NBA.01	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NBA.02	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NBA.03	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NBA.04	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NBA.05	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NBA.06	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NBA.07	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.NBA.08	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.MLB.01	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.MLB.02	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.MLB.BIG.INNING	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.MLS.01	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.MLS.02	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.MLS.03	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.MLS.04	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.T.TENNIS.01	No match scheduled	The next match shows up here as soon as it is on the schedule.
+ph.T.TENNIS.02	No match scheduled	The next match shows up here as soon as it is on the schedule.
+ph.T.TENNIS.03	No match scheduled	The next match shows up here as soon as it is on the schedule.
+ph.T.TENNIS.04	No match scheduled	The next match shows up here as soon as it is on the schedule.
+ph.T.ESPNPLUS.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.T.ESPNPLUS.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.T.ESPNPLUS.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.T.ESPNPLUS.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.T.PEACOCK.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.T.PEACOCK.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.T.PEACOCK.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.T.PEACOCK.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.T.F1.TV	No session scheduled	Race weekends show up here.
+ph.T.F1.PIT	No session scheduled	Race weekends show up here.
+ph.T.F1.TRACKER	No session scheduled	Race weekends show up here.
+ph.T.F1.DATA	No session scheduled	Race weekends show up here.
+ph.T.MOTOGP.01	No session scheduled	Race weekends show up here.
+ph.T.MOTOGP.02	No session scheduled	Race weekends show up here.
+ph.T.PARAMOUNT.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.T.PARAMOUNT.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.T.PARAMOUNT.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.T.PARAMOUNT.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.T.PPV.05	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.T.PPV.06	No event scheduled	The next event shows up here as soon as it is on the schedule.
 ph.G.SKY.SPORTS.BOX.OFFICE	Sky Sports Box Office	Pay-per-view events when scheduled.
-ph.G.UFC.01	UFC · No event yet	UFC events show up here on fight day.
-ph.G.UFC.02	UFC · No event yet	UFC events show up here on fight day.
+ph.G.UFC.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.UFC.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
 ph.G.BOXING.01	Boxing · No fight yet	Boxing cards show up here on fight night.
 ph.G.BOXING.02	Boxing · No fight yet	Boxing cards show up here on fight night.
 ph.G.BOXING.03	Boxing · No fight yet	Boxing cards show up here on fight night.
 ph.G.BOXING.04	Boxing · No fight yet	Boxing cards show up here on fight night.
-ph.G.PPV.01	UK PPV · No event yet	UK pay-per-view events show up here on event day.
-ph.G.PPV.02	UK PPV · No event yet	UK pay-per-view events show up here on event day.
-ph.G.PPV.03	UK PPV · No event yet	UK pay-per-view events show up here on event day.
-ph.G.PPV.04	UK PPV · No event yet	UK pay-per-view events show up here on event day.
-ph.G.PPV.05	UK PPV · No event yet	UK pay-per-view events show up here on event day.
-ph.G.PPV.06	UK PPV · No event yet	UK pay-per-view events show up here on event day.
-ph.G.DAZN.01	DAZN · No event yet	DAZN fights and matches show up here on the day.
-ph.G.DAZN.02	DAZN · No event yet	DAZN fights and matches show up here on the day.
-ph.G.DAZN.03	DAZN · No event yet	DAZN fights and matches show up here on the day.
-ph.G.DAZN.04	DAZN · No event yet	DAZN fights and matches show up here on the day.
-ph.G.TRILLERTV.01	TrillerTV · No event yet	TrillerTV fights and events show up here on the day.
-ph.G.TRILLERTV.02	TrillerTV · No event yet	TrillerTV fights and events show up here on the day.
-ph.G.TRILLERTV.03	TrillerTV · No event yet	TrillerTV fights and events show up here on the day.
-ph.G.TRILLERTV.04	TrillerTV · No event yet	TrillerTV fights and events show up here on the day.
-ph.G.LIVE.EVENT.01	Live Event · No event yet	Live sports and specials show up here on the day.
-ph.G.LIVE.EVENT.02	Live Event · No event yet	Live sports and specials show up here on the day.
-ph.G.LIVE.EVENT.03	Live Event · No event yet	Live sports and specials show up here on the day.
-ph.G.LIVE.EVENT.04	Live Event · No event yet	Live sports and specials show up here on the day.
-ph.G.LIVE.EVENT.05	Live Event · No event yet	Live sports and specials show up here on the day.
-ph.G.LIVE.EVENT.06	Live Event · No event yet	Live sports and specials show up here on the day.
-ph.G.LIVE.EVENT.07	Live Event · No event yet	Live sports and specials show up here on the day.
-ph.G.LIVE.EVENT.08	Live Event · No event yet	Live sports and specials show up here on the day.
-ph.G.LIVE.EVENT.09	Live Event · No event yet	Live sports and specials show up here on the day.
-ph.G.LIVE.EVENT.10	Live Event · No event yet	Live sports and specials show up here on the day.
-ph.G.NETFLIX.01	Netflix · No event yet	Netflix live events show up here on event day.
-ph.G.NETFLIX.02	Netflix · No event yet	Netflix live events show up here on event day.
-ph.G.SPORTSNET.01	Sportsnet+ · No event yet	Sportsnet+ games and events show up here on the day.
-ph.G.SPORTSNET.02	Sportsnet+ · No event yet	Sportsnet+ games and events show up here on the day.
-ph.G.SPORTSNET.03	Sportsnet+ · No event yet	Sportsnet+ games and events show up here on the day.
-ph.G.SPORTSNET.04	Sportsnet+ · No event yet	Sportsnet+ games and events show up here on the day.
-ph.G.TSN.01	TSN+ · No event yet	TSN+ games and events show up here on the day.
-ph.G.TSN.02	TSN+ · No event yet	TSN+ games and events show up here on the day.
-ph.G.TSN.03	TSN+ · No event yet	TSN+ games and events show up here on the day.
-ph.G.TSN.04	TSN+ · No event yet	TSN+ games and events show up here on the day.
+ph.G.PPV.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.PPV.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.PPV.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.PPV.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.PPV.05	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.PPV.06	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.DAZN.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.DAZN.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.DAZN.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.DAZN.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.TRILLERTV.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.TRILLERTV.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.TRILLERTV.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.TRILLERTV.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.LIVE.EVENT.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.LIVE.EVENT.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.LIVE.EVENT.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.LIVE.EVENT.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.LIVE.EVENT.05	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.LIVE.EVENT.06	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.LIVE.EVENT.07	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.LIVE.EVENT.08	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.LIVE.EVENT.09	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.LIVE.EVENT.10	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.NETFLIX.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.NETFLIX.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.SPORTSNET.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.SPORTSNET.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.SPORTSNET.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.SPORTSNET.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.TSN.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.TSN.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.TSN.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.TSN.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
 ph.G.NFL.01	NFL · No game yet	NFL games show up here on game day, a few hours before kickoff.
 ph.G.NFL.02	NFL · No game yet	NFL games show up here on game day, a few hours before kickoff.
 ph.G.NFL.03	NFL · No game yet	NFL games show up here on game day, a few hours before kickoff.
@@ -169,10 +169,10 @@ ph.G.NBA.05	NBA · No game yet	Tonight's NBA games show up here a few hours befo
 ph.G.NBA.06	NBA · No game yet	Tonight's NBA games show up here a few hours before tip-off.
 ph.G.MLB.01	MLB · No game yet	Today's MLB games show up here a few hours before first pitch.
 ph.G.MLB.02	MLB · No game yet	Today's MLB games show up here a few hours before first pitch.
-ph.G.PARAMOUNT.01	Paramount+ · No event yet	Live events like UFC and PBR show up here on event day.
-ph.G.PARAMOUNT.02	Paramount+ · No event yet	Live events like UFC and PBR show up here on event day.
-ph.G.PARAMOUNT.03	Paramount+ · No event yet	Live events like UFC and PBR show up here on event day.
-ph.G.PARAMOUNT.04	Paramount+ · No event yet	Live events like UFC and PBR show up here on event day.
+ph.G.PARAMOUNT.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.PARAMOUNT.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.PARAMOUNT.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.G.PARAMOUNT.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
 ph.G.TENNIS.01	Tennis · No match yet	Live tennis matches show up here on match days.
 ph.G.TENNIS.02	Tennis · No match yet	Live tennis matches show up here on match days.
 ph.G.TENNIS.03	Tennis · No match yet	Live tennis matches show up here on match days.
@@ -239,120 +239,132 @@ ph.W.CAMEROON	CANAL 2	National television from Cameroon.
 ph.W.FINLAND	NELONEN	National television from Finland.
 ph.W.GHANA	GBC	National television from Ghana.
 ph.W.SOUTH.AFRICA	E.TV	National television from South Africa.
-ph.NHL.01	NHL 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.02	NHL 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.03	NHL 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.04	NHL 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.05	NHL 05 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.06	NHL 06 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.07	NHL 07 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.08	NHL 08 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.09	NHL 09 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.10	NHL 10 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.11	NHL 11 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.12	NHL 12 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.13	NHL 13 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.14	NHL 14 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.15	NHL 15 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NHL.16	NHL 16 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.01	NBA 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.02	NBA 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.03	NBA 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.04	NBA 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.05	NBA 05 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.06	NBA 06 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.07	NBA 07 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.08	NBA 08 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.09	NBA 09 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.10	NBA 10 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.11	NBA 11 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.12	NBA 12 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.13	NBA 13 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.14	NBA 14 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NBA.15	NBA 15 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.07	NFL 07 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.08	NFL 08 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.09	NFL 09 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.10	NFL 10 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.11	NFL 11 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.12	NFL 12 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.13	NFL 13 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.14	NFL 14 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.15	NFL 15 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.NFL.16	NFL 16 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.01	Sportsnet+ 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.02	Sportsnet+ 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.03	Sportsnet+ 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.04	Sportsnet+ 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.05	Sportsnet+ 05 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.06	Sportsnet+ 06 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.07	Sportsnet+ 07 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.08	Sportsnet+ 08 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.09	Sportsnet+ 09 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.10	Sportsnet+ 10 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.11	Sportsnet+ 11 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.12	Sportsnet+ 12 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.13	Sportsnet+ 13 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.14	Sportsnet+ 14 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.15	Sportsnet+ 15 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.16	Sportsnet+ 16 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.17	Sportsnet+ 17 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.18	Sportsnet+ 18 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.19	Sportsnet+ 19 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.SPORTSNET+.20	Sportsnet+ 20 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TSN+.01	TSN+ 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TSN+.02	TSN+ 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TSN+.03	TSN+ 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TSN+.04	TSN+ 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TSN+.05	TSN+ 05 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TSN+.06	TSN+ 06 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TSN+.07	TSN+ 07 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TSN+.08	TSN+ 08 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TSN+.09	TSN+ 09 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.TSN+.10	TSN+ 10 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.PEACOCK.01	Peacock 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.PEACOCK.02	Peacock 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.PEACOCK.03	Peacock 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.PEACOCK.04	Peacock 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.PEACOCK.05	Peacock 05 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.PEACOCK.06	Peacock 06 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.PEACOCK.07	Peacock 07 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.PEACOCK.08	Peacock 08 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.PEACOCK.09	Peacock 09 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
-ph.PEACOCK.10	Peacock 10 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.01	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.02	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.03	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.04	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.05	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.06	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.07	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.08	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.09	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.10	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.11	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.12	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.13	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.14	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.15	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NHL.16	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.01	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.02	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.03	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.04	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.05	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.06	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.07	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.08	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.09	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.10	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.11	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.12	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.13	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.14	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NBA.15	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.07	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.08	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.09	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.10	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.11	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.12	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.13	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.14	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.15	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.NFL.16	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.05	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.06	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.07	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.08	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.09	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.10	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.11	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.12	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.13	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.14	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.15	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.16	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.17	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.18	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.19	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.SPORTSNET+.20	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TSN+.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TSN+.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TSN+.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TSN+.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TSN+.05	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TSN+.06	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TSN+.07	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TSN+.08	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TSN+.09	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.TSN+.10	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.PEACOCK.01	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.PEACOCK.02	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.PEACOCK.03	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.PEACOCK.04	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.PEACOCK.05	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.PEACOCK.06	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.PEACOCK.07	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.PEACOCK.08	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.PEACOCK.09	No event scheduled	The next event shows up here as soon as it is on the schedule.
+ph.PEACOCK.10	No event scheduled	The next event shows up here as soon as it is on the schedule.
 ph.W.ROMANIA	PRO TV	National television from Romania.
 ph.X.CANADA.LOCAL.JOYTV	Joytv	Faith and family shows from Metro Vancouver.
-ph.MLB.01	MLB 01	Live baseball. Games show up here when the season is on.
-ph.MLB.02	MLB 02	Live baseball. Games show up here when the season is on.
-ph.MLB.03	MLB 03	Live baseball. Games show up here when the season is on.
-ph.MLB.04	MLB 04	Live baseball. Games show up here when the season is on.
-ph.MLB.05	MLB 05	Live baseball. Games show up here when the season is on.
-ph.MLB.06	MLB 06	Live baseball. Games show up here when the season is on.
-ph.MLB.07	MLB 07	Live baseball. Games show up here when the season is on.
-ph.MLB.08	MLB 08	Live baseball. Games show up here when the season is on.
-ph.MLB.09	MLB 09	Live baseball. Games show up here when the season is on.
-ph.MLB.10	MLB 10	Live baseball. Games show up here when the season is on.
-ph.MLB.11	MLB 11	Live baseball. Games show up here when the season is on.
-ph.MLB.12	MLB 12	Live baseball. Games show up here when the season is on.
-ph.MLB.13	MLB 13	Live baseball. Games show up here when the season is on.
-ph.MLB.14	MLB 14	Live baseball. Games show up here when the season is on.
-ph.MLB.15	MLB 15	Live baseball. Games show up here when the season is on.
-ph.MLS.01	MLS 01	Live soccer. Games show up here when the season is on.
-ph.MLS.02	MLS 02	Live soccer. Games show up here when the season is on.
-ph.MLS.03	MLS 03	Live soccer. Games show up here when the season is on.
-ph.MLS.04	MLS 04	Live soccer. Games show up here when the season is on.
-ph.MLS.05	MLS 05	Live soccer. Games show up here when the season is on.
-ph.MLS.06	MLS 06	Live soccer. Games show up here when the season is on.
-ph.MLS.07	MLS 07	Live soccer. Games show up here when the season is on.
-ph.MLS.08	MLS 08	Live soccer. Games show up here when the season is on.
-ph.MLS.09	MLS 09	Live soccer. Games show up here when the season is on.
-ph.MLS.10	MLS 10	Live soccer. Games show up here when the season is on.
-ph.MLS.11	MLS 11	Live soccer. Games show up here when the season is on.
-ph.MLS.12	MLS 12	Live soccer. Games show up here when the season is on.
-ph.MLS.13	MLS 13	Live soccer. Games show up here when the season is on.
-ph.MLS.14	MLS 14	Live soccer. Games show up here when the season is on.
-ph.MLS.15	MLS 15	Live soccer. Games show up here when the season is on.
+ph.MLB.01	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLB.02	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLB.03	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLB.04	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLB.05	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLB.06	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLB.07	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLB.08	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLB.09	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLB.10	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLB.11	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLB.12	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLB.13	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLB.14	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLB.15	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.01	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.02	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.03	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.04	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.05	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.06	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.07	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.08	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.09	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.10	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.11	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.12	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.13	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.14	No game scheduled	The next game shows up here as soon as it is on the schedule.
+ph.MLS.15	No game scheduled	The next game shows up here as soon as it is on the schedule.
 plex.tv.LiveNOW.from.FOX.plex	LiveNOW from FOX	Live news as it happens, all day.
 ph.CITYNEWS.TORONTO	CityNews Toronto	Live news, weather and traffic for Toronto.
 ph.DOCUMENTARY	Documentary Channel	Documentary films and series, all day.
 ph.TYT	TYT	News and politics talk from The Young Turks.
+ph.CHILL.FIREPLACE	Fireplace · Ambient	A crackling fire, all day long.
+ph.CHILL.REDWOODS	Redwoods · Ambient	Giant trees and forest light.
+ph.CHILL.FLOWERS	Flowers · Ambient	Blooms and meadows up close.
+ph.CHILL.EARTH	Earth · Ambient	Ice, coasts and wild places from above.
+ph.CHILL.WILD.EARTH	Wild Earth · Ambient	Safari and wildlife from Africa.
+ph.CHILL.SWITZERLAND	Switzerland · Ambient	Alps, lakes and mountain villages.
+ph.CHILL.ITALY	Italy · Ambient	Coastlines, hill towns and blue water.
+ph.CHILL.EUROPE	Europe · Ambient	Old towns and castles from above.
+ph.CHILL.MOROCCO	Morocco · Ambient	Desert, coast and old cities.
+ph.CHILL.TURKEY	Turkey · Ambient	The Bosphorus, coasts and mountains.
+ph.CHILL.AUSTRALIA	Australia · Ambient	Beaches, cliffs and wild country.
+ph.CHILL.VIETNAM	Vietnam · Ambient	Green hills, rivers and mist.

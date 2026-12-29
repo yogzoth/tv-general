@@ -229,8 +229,9 @@ def _utc(y, mo, d, h, mi, tz=None):
     return int(datetime(y, mo, d, h, mi, tzinfo=ZoneInfo(tz)).timestamp())
 
 
-def parse_event(raw):
-    """Return (title, start, stop) from a provider slot name, or None when the slot is empty."""
+def parse_event(raw, seen=None):
+    """Return (title, start, stop) from a provider slot name, or None when the slot is empty.
+    seen = when this name first showed up; it tells tonight's 10pm game from last night's."""
     import re
     s = re.sub(r"[^\x00-\x7FÀ-ſ]+", " ", raw)            # drop superscript tags
     if re.search(r"no event", s, re.I):
@@ -238,8 +239,9 @@ def parse_event(raw):
     # Trex slot formats
     s = re.sub(r"\s*:\s*(NBA|NHL|NFL|MLB|Tennis|Paramount\+)\s+\d+\s*$", "", s, flags=re.I)
     s = re.sub(r"^\s*(MLB\s+\d+\s*:|\(Apple\)\s*\(MLS\)\s*\d+\s*\|)\s*", "", s, flags=re.I)
-    m = re.match(r"^\s*(?:NHL|NFL)\s*\|\s*\d+\s*-\s*(\d{1,2})(?::(\d\d))?\s*(am|pm)\s+(.+)$", s, re.I)
-    if m:                                                            # "NHL | 01 - 7pm Sharks at Canadiens"
+    night = re.search(r"-\s*([MTS])NF\s+\d", s)                     # Monday, Thursday or Sunday Night Football
+    m = re.match(r"^\s*(?:(?:NHL|NFL)\s*\|\s*|LIVE EVENT\s+)\d+\s*-\s*(?:[MTS]NF\s+)?(\d{1,2})(?::(\d\d))?\s*(am|pm)\s+(.+)$", s, re.I)
+    if m:                                                            # "NHL | 01 - 7pm Sharks at Canadiens", "NFL | 16 - MNF 8:15pm ..."
         s = f"{m.group(4)} {m.group(1)}:{m.group(2) or '00'} {m.group(3).upper()} ET"
     trex_start = None
     m = re.search(r"\s*@\s*([A-Za-z]{3})\s+(\d{1,2})\s+(\d{1,2}):(\d\d)\s*(AM|PM)\s*(?:-\s*(.+))?$", s)
@@ -286,10 +288,21 @@ def parse_event(raw):
         h = int(m.group(1)) % 12 + (12 if m.group(3).upper() == "PM" else 0)
         today = datetime.now(ZoneInfo("America/New_York"))
         start = _utc(today.year, today.month, today.day, h, int(m.group(2) or 0), tz="America/New_York")
-        if start - time.time() > 14 * 3600:                         # last night's game still in the name
-            start -= 86400
+        if seen is None:
+            if start - time.time() > 14 * 3600:                     # last night's game still in the name
+                start -= 86400
+        else:                                                        # first such time after the name appeared
+            while start - 86400 > seen - EVENT_HOURS * 3600:
+                start -= 86400
+            while start <= seen - EVENT_HOURS * 3600:
+                start += 86400
+        if night:                                                    # the nearest such weekday, so old names expire
+            want = {"M": 0, "T": 3, "S": 6}[night.group(1)]
+            start = min((start + d * 86400 for d in range(-6, 7)
+                         if datetime.fromtimestamp(start + d * 86400, ZoneInfo("America/New_York")).weekday() == want),
+                        key=lambda x: abs(x - time.time()))
         s = s[:m.start()]
-        if s.isupper():                                              # "CANADIENS AT CAPITALS" -> "Canadiens at Capitals"
+        if s.isupper() and re.search(r"\b(AT|VS?)\b|@", s):                                              # "CANADIENS AT CAPITALS" -> "Canadiens at Capitals"
             s = " ".join(w if re.fullmatch(r"(UFC|PBR|NHL|NBA|MLB|NFL|WWE|II|III|\d+:?)", w) else
                          w.lower() if w.lower() in ("at", "vs", "vs.", "and", "of", "the", "@") and i else w.capitalize()
                          for i, w in enumerate(s.split()))
@@ -305,6 +318,7 @@ def parse_event(raw):
         s = f"{parts[0]} ({parts[1]})"
     else:
         s = " | ".join(parts)
+    s = re.sub(r"\s+_\s+", " - ", s).replace("_", "-").replace("`", "'")
     s = re.sub(r"\s{2,}", " ", s).strip(" -:|")
     words = [w for w in re.findall(r"[A-Za-z]+", s.lower()) if w not in GENERIC_WORDS]
     if len(" ".join(words)) < 4:
@@ -315,26 +329,40 @@ def parse_event(raw):
     return s, start, stop
 
 
+def up_next(title, start):
+    """What an event slot shows while it waits: the event and its start, BC and Eastern time."""
+    from datetime import datetime, timedelta, timezone
+    from zoneinfo import ZoneInfo
+    # BC stays on UTC-7 all year since 2026; set by hand because older time zone files still switch
+    pt = datetime.fromtimestamp(start, timezone(timedelta(hours=-7)))
+    et = datetime.fromtimestamp(start, ZoneInfo("America/New_York"))
+    clock = lambda d: d.strftime("%I:%M %p").lstrip("0")
+    day = "" if start - time.time() < 20 * 3600 else pt.strftime("%a ")
+    return (f"Next: {title} ({day}{clock(pt)} BC)",
+            f"Starts {pt.strftime('%A, %B')} {pt.day} at {clock(pt)} BC time, {clock(et)} Eastern.")
+
+
 def event_listings(cid, event, fallback):
     """Fallback blocks all day, with the event in its time slot (or all day if no time given)."""
     title, start, stop = event
     if not start:
         return placeholder_listings(cid, title, "Today's event on this channel, per the provider. Times are not exact.")
     stop = stop or start + EVENT_HOURS * 3600
+    after, fallback = fallback, up_next(title, start)
     t0 = (int(time.time()) // 3600) * 3600 - 86400
     t1 = t0 + (PLACEHOLDER_DAYS + 1) * 86400
     blocks, t = [], t0
     while t < t1:
         nxt = t + 3600
         if nxt <= start or t >= stop:
-            blocks.append((t, nxt, fallback[0], fallback[1]))
+            blocks.append((t, nxt, *(after if t >= stop else fallback)))
         else:
             if t < start:
                 blocks.append((t, start, fallback[0], fallback[1]))
             if t <= start < nxt:
                 blocks.append((start, stop, f"{title} {LIVE_TAG}", "Live event. Time from the provider listing."))
             if t < stop < nxt:
-                blocks.append((stop, nxt, fallback[0], fallback[1]))
+                blocks.append((stop, nxt, *after))
         t = nxt
     if start < t0 or start >= t1:
         blocks.append((start, stop, f"{title} {LIVE_TAG}", "Live event. Time from the provider listing."))
@@ -886,7 +914,12 @@ def main():
         if cid in ph:
             tag, num = slots.get(cid, ("1", None))
             raw = names.get(tag, {}).get(num)
-            event = parse_event(raw) if raw else None
+            raw_first = None
+            if raw:
+                was = old_state.get("raw:" + cid)
+                raw_first = was[1] if was and was[0] == raw else int(time.time())
+                new_state["raw:" + cid] = [raw, raw_first]
+            event = parse_event(raw, raw_first) if raw else None
             if event and not event[1]:
                 prev = old_state.get(cid)
                 first = prev[1] if prev and prev[0] == event[0] else int(time.time())
@@ -898,7 +931,7 @@ def main():
                 ev_used += 1
             else:
                 body.write(placeholder_listings(cid, *ph[cid]))
-            channels.setdefault(cid, f"<channel id={quoteattr(cid)}><display-name>{escape(ph[cid][0])}</display-name></channel>")
+            channels.setdefault(cid, f"<channel id={quoteattr(cid)}><display-name>{escape(ph[cid][0] if not ph[cid][0].startswith("No ") else re.sub(r"^ph[.](T[.])?", "", cid).replace(".", " "))}</display-name></channel>")
             filled.add(cid)
             ph_used += 1
     report.append(f"placeholders: {ph_used} channels, {ev_used} of them showing a live event")
