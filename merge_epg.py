@@ -17,6 +17,7 @@ merge_epg.py: builds one guide (epg.xml.gz and epg.xml) for the tv-general-trex 
 Provider links contain logins, so they are never written in this repo. They come
 from the PROVIDER_EPG_URL (Trex) and PROVIDER2_EPG_URL (old tv-general) secrets.
 """
+import html
 import gzip
 import io
 import os
@@ -86,13 +87,15 @@ def tidy_overlaps(text):
     out, dropped = [], 0
     for cid, items in by.items():
         items.sort(key=lambda i: (i[0], -i[1]))
-        last_end = None
+        last_end = last_start = None
         for t0, t1, x in items:
-            if last_end is not None and t0 < last_end - 300:
+            if last_end is not None and (t0 < last_end - 300 or t0 == last_start or t1 <= last_end):
                 dropped += 1
                 continue
+            if last_end is not None and t0 < last_end:       # a few minutes over: end the earlier show on time
+                out[-1] = re.sub(r'stop="[^"]+"', f'stop="{time.strftime("%Y%m%d%H%M%S", time.gmtime(t0))} +0000"', out[-1], count=1)
             out.append(x)
-            last_end = max(t1, last_end or 0)
+            last_start, last_end = t0, max(t1, last_end or 0)
     return "".join(out), dropped
 
 
@@ -867,10 +870,11 @@ def main():
             c, st = re.search(r'channel="([^"]+)"', a), re.search(r'start="([^"]+)"', a)
             if c and st:
                 t0 = _epoch(st.group(1))
-                if t0 is not None and t0 < first.get(c.group(1), 1e18):
-                    first[c.group(1)] = t0
+                cid = html.unescape(c.group(1))      # "A&amp;E" here is "A&E" in the parsed guide below
+                if t0 is not None and t0 < first.get(cid, 1e18):
+                    first[cid] = t0
         fh, label = open_source(prev_url, tmpdir)
-        kept, revived = 0, set()
+        kept, revived, seen_prev = 0, set(), set()
         now = time.time()
         if fh is not None:
             try:
@@ -885,7 +889,8 @@ def main():
                         if cid in ids and not cid.startswith("ph.") and cid not in ph_ids_cache():
                             s0, e0 = _epoch(el.get("start")), _epoch(el.get("stop"))
                             lim = first.get(cid)
-                            if s0 is not None and e0 is not None and e0 > now - 6 * 3600 and (lim is None or s0 < lim):
+                            if s0 is not None and e0 is not None and e0 > now - 6 * 3600 and (lim is None or s0 < lim) and (cid, s0) not in seen_prev:
+                                seen_prev.add((cid, s0))
                                 if lim is not None and e0 > lim:
                                     el.set("stop", time.strftime("%Y%m%d%H%M%S", time.gmtime(lim)) + " +0000")
                                 body.write(ET.tostring(el, encoding="unicode"))
