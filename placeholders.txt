@@ -1,5 +1,5 @@
 # id<TAB>title<TAB>description  (used only when no real listings exist)
-ph.CITYNEWS.24.7	CityNews 24/7	Live news, weather and traffic around the clock.
+ph.CITYNEWS.24.7	CityNews Edmonton	Live news, weather and traffic for Edmonton.
 ph.UFC	UFC	UFC fights, replays and shows.
 ph.WWE	WWE	WWE shows, replays and live events.
 ph.TRILLERTV	TrillerTV	Combat sports, replays and live events.
@@ -234,8 +234,90 @@ ph.CTV.RED.DEER	CTV Red Deer	Local CTV station for Red Deer, Alberta.
 ph.GLOBAL.NEWS.CALGARY	Global News Calgary	Live local news from Calgary.
 ph.GLOBAL.NEWS.WINNIPEG	Global News Winnipeg	Live local news from Winnipeg.
 ph.GLOBAL.NEWS.TORONTO	Global News Toronto	Live local news from Toronto.
-ph.CITYNEWS.24/7.WEST	CityNews 24/7 West	Live news around the clock.
+ph.CITYNEWS.24/7.WEST	CityNews Vancouver	Live news, weather and traffic for Vancouver.
 ph.W.CAMEROON	CANAL 2	National television from Cameroon.
 ph.W.FINLAND	NELONEN	National television from Finland.
 ph.W.GHANA	GBC	National television from Ghana.
 ph.W.SOUTH.AFRICA	E.TV	National television from South Africa.
+ph.NHL.01	NHL 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.02	NHL 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.03	NHL 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.04	NHL 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.05	NHL 05 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.06	NHL 06 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.07	NHL 07 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.08	NHL 08 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.09	NHL 09 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.10	NHL 10 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.11	NHL 11 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.12	NHL 12 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.13	NHL 13 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.14	NHL 14 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.15	NHL 15 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NHL.16	NHL 16 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.01	NBA 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.02	NBA 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.03	NBA 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.04	NBA 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.05	NBA 05 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.06	NBA 06 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.07	NBA 07 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.08	NBA 08 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.09	NBA 09 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.10	NBA 10 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.11	NBA 11 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.12	NBA 12 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.13	NBA 13 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.14	NBA 14 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NBA.15	NBA 15 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NFL.07	NFL 07 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NFL.08	NFL 08 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NFL.09	NFL 09 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NFL.10	NFL 10 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NFL.11	NFL 11 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NFL.12	NFL 12 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NFL.13	NFL 13 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NFL.14	NFL 14 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NFL.15	NFL 15 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.NFL.16	NFL 16 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.01	Sportsnet+ 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.02	Sportsnet+ 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.03	Sportsnet+ 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.04	Sportsnet+ 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.05	Sportsnet+ 05 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.06	Sportsnet+ 06 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.07	Sportsnet+ 07 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.08	Sportsnet+ 08 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.09	Sportsnet+ 09 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.10	Sportsnet+ 10 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.11	Sportsnet+ 11 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.12	Sportsnet+ 12 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.13	Sportsnet+ 13 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.14	Sportsnet+ 14 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.15	Sportsnet+ 15 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.16	Sportsnet+ 16 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.17	Sportsnet+ 17 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.18	Sportsnet+ 18 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.19	Sportsnet+ 19 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.SPORTSNET+.20	Sportsnet+ 20 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.TSN+.01	TSN+ 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.TSN+.02	TSN+ 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.TSN+.03	TSN+ 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.TSN+.04	TSN+ 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.TSN+.05	TSN+ 05 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.TSN+.06	TSN+ 06 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.TSN+.07	TSN+ 07 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.TSN+.08	TSN+ 08 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.TSN+.09	TSN+ 09 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.TSN+.10	TSN+ 10 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.PEACOCK.01	Peacock 01 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.PEACOCK.02	Peacock 02 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.PEACOCK.03	Peacock 03 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.PEACOCK.04	Peacock 04 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.PEACOCK.05	Peacock 05 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.PEACOCK.06	Peacock 06 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.PEACOCK.07	Peacock 07 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.PEACOCK.08	Peacock 08 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.PEACOCK.09	Peacock 09 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.PEACOCK.10	Peacock 10 · Event slot	Shows a live event when one is scheduled. Check the channel for today's card.
+ph.W.ROMANIA	PRO TV	National television from Romania.
